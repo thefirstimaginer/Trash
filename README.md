@@ -1,0 +1,2 @@
+# Trash
+A simple repository that i throw study related code here, i'm trying to avoid AI in my projects because idk almost nothing abt the fundamentals of programming only type code without understanding it, so i decided to pause my other projects to start investing time in my knowledge abt programming, i'm starting with C because is a language that is convenient to me, i use a Linux machine, so it comes with GCC and stuff, maybe i try C++ then Python, Lua or Java-TypeScript and finally Rust.
